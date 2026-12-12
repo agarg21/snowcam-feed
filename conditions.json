@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T18:21:54+00:00",
+ "generated_at": "2026-12-12T19:23:21+00:00",
  "window_minutes": 45,
  "resorts": {
   "hunter": {
@@ -16,25 +16,25 @@
     {
      "name": "Base Area",
      "role": "base",
-     "read_at": "2026-12-12T17:18:21+00:00",
+     "read_at": "2026-12-12T19:18:37+00:00",
      "no_read": null
     },
     {
      "name": "Midstation",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:21+00:00",
+     "read_at": "2026-12-12T19:18:37+00:00",
      "no_read": null
     },
     {
      "name": "Hunter East",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:21+00:00",
+     "read_at": "2026-12-12T19:18:37+00:00",
      "no_read": null
     },
     {
      "name": "Summit",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:21+00:00",
+     "read_at": "2026-12-12T19:18:37+00:00",
      "no_read": null
     }
    ],
@@ -51,27 +51,27 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Hunter Mountain: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 1.0
+     "conf": 0.999
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.992
+     "conf": 0.994
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.992
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 0.997
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.996
+     "conf": 0.94
     },
     "falling_snow": {
      "value": "no",
@@ -101,7 +101,7 @@
      "name": "Snow Stake",
      "role": "stake",
      "read_at": null,
-     "no_read": "not read yet"
+     "no_read": "feed frozen"
     },
     {
      "name": "Summit",
@@ -118,13 +118,13 @@
     {
      "name": "Carinthia",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:21+00:00",
+     "read_at": "2026-12-12T19:18:37+00:00",
      "no_read": null
     },
     {
      "name": "Main Base Area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:11+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     }
    ],
@@ -141,7 +141,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Mount Snow: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -153,15 +153,15 @@
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.984
+     "conf": 0.985
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.992
+     "conf": 0.994
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.999
+     "conf": 0.998
     },
     "falling_snow": {
      "value": "no",
@@ -208,7 +208,7 @@
     {
      "name": "Roundhouse",
      "role": "base",
-     "read_at": "2026-12-12T18:18:12+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     }
    ],
@@ -225,11 +225,11 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Okemo: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.996
+     "conf": 0.994
     },
     "snow_cover": {
      "value": "thin",
@@ -241,11 +241,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.998
+     "conf": 0.997
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.999
+     "conf": 0.998
     },
     "falling_snow": {
      "value": "no",
@@ -274,7 +274,7 @@
     {
      "name": "Base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:12+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     }
    ],
@@ -291,23 +291,19 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Windham Mountain Club: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.984
+     "conf": 0.994
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.995
-    },
-    "snowmaking": {
-     "value": "off",
-     "conf": 0.761
+     "conf": 0.99
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.995
+     "conf": 0.983
     },
     "falling_snow": {
      "value": "no",
@@ -336,13 +332,13 @@
     {
      "name": "Killington base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:12+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     },
     {
      "name": "61e3ce02-faaa-4499-a547-6574ef6fa4f6",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:22+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     },
     {
@@ -366,7 +362,7 @@
     {
      "name": "a0de9878-d7b7-4906-9e83-536fde35c8a9",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:23+00:00",
+     "read_at": "2026-12-12T19:18:38+00:00",
      "no_read": null
     },
     {
@@ -379,21 +375,21 @@
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 4,
+    "precip_chance_next24_pct": 3,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.6045&lon=-72.8201",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Killington: good cover, no new snow.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "status": "Looks good",
+   "label": "Looks good",
+   "verdict": "Go",
+   "line": "Killington: good cover, fresh snow.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
-     "value": "none",
-     "conf": 0.997
+     "value": "light",
+     "conf": 0.977
     },
     "snow_cover": {
      "value": "good",
@@ -416,20 +412,20 @@
    "lon": -72.5045,
    "tz": "America/New_York",
    "cam_page": "https://jaypeakresort.com/resort/photo-day",
-   "cams_used": 3,
+   "cams_used": 2,
    "cams_total": 3,
    "cams": [
     {
      "name": "Jay Peak summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:12+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
      "name": "Jay Peak lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:13+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     },
     {
      "name": "Jay Peak mountain view",
@@ -441,7 +437,7 @@
    "forecast": {
     "snow_next24_in": 0.1,
     "snow_next72_in": 0.1,
-    "precip_chance_next24_pct": 26,
+    "precip_chance_next24_pct": 21,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.9379&lon=-72.5045",
@@ -451,7 +447,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Jay Peak: no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -484,7 +480,7 @@
     {
      "name": "Stowe Mountain Lodge base",
      "role": "base",
-     "read_at": "2026-12-12T17:18:22+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
@@ -502,40 +498,36 @@
     {
      "name": "Village ice rink",
      "role": "base",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 14,
+    "precip_chance_next24_pct": 10,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.5303&lon=-72.7814",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Busy",
-   "label": "Busy",
-   "verdict": "Busy",
-   "line": "Stowe: good cover, base busy, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "status": "Fair",
+   "label": "Fair",
+   "verdict": "OK",
+   "line": "Stowe: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.996
+     "conf": 0.995
     },
     "snowmaking": {
      "value": "off",
      "conf": 0.999
     },
-    "base_busyness": {
-     "value": "busy",
-     "conf": 0.888
-    },
     "falling_snow": {
      "value": "no",
-     "conf": 0.975
+     "conf": 0.97
     }
    },
    "stake_inches": null,
@@ -560,13 +552,13 @@
     {
      "name": "Top of Cindy's Run",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
      "name": "Tannenbaum Base Area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
@@ -578,20 +570,20 @@
     {
      "name": "Mardi Gras Top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
      "name": "Main Lodge Camera",
      "role": "base",
-     "read_at": "2026-12-12T17:18:22+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 39,
+    "precip_chance_next24_pct": 53,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.2628&lon=-78.6694",
@@ -601,15 +593,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Holiday Valley: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.999
+     "conf": 1.0
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.999
+     "conf": 1.0
     },
     "snowmaking": {
      "value": "off",
@@ -617,7 +609,7 @@
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 1.0
+     "conf": 0.999
     },
     "falling_snow": {
      "value": "no",
@@ -653,7 +645,7 @@
      "name": "Snow stake",
      "role": "stake",
      "read_at": null,
-     "no_read": "not read yet"
+     "no_read": "feed frozen"
     },
     {
      "name": "Sugarbush Snow Stake",
@@ -664,13 +656,13 @@
     {
      "name": "yt:dR2pY9L3md8",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:24+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
      "name": "Sugarbush base lodge",
      "role": "base",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     }
    ],
@@ -687,27 +679,27 @@
    "label": "Looks good",
    "verdict": "Go",
    "line": "Sugarbush: good cover, fresh snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "light",
-     "conf": 0.997
+     "conf": 0.973
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.991
+     "conf": 1.0
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.979
+     "conf": 0.956
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.828
+     "conf": 0.986
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.998
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -732,13 +724,13 @@
     {
      "name": "Snow Bowl trail",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:22+00:00",
+     "read_at": "2026-12-12T19:18:39+00:00",
      "no_read": null
     },
     {
      "name": "Sun Bowl Base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:13+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
@@ -756,7 +748,7 @@
     {
      "name": "yt:SqWPtm63rJc",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:24+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     }
    ],
@@ -773,11 +765,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Stratton: thin cover, base busy, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "thin",
-     "conf": 0.996
+     "conf": 0.994
+    },
+    "visibility": {
+     "value": "clear",
+     "conf": 0.939
     },
     "snowmaking": {
      "value": "off",
@@ -814,19 +810,19 @@
     {
      "name": "Tubing park and base",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:14+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
      "name": "North Pole lift",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:14+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
      "name": "Beginner slope conveyor lifts",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:23+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
@@ -839,7 +835,7 @@
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 21,
+    "precip_chance_next24_pct": 23,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.0228&lon=-79.2973",
@@ -849,19 +845,19 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Seven Springs: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.999
+     "conf": 1.0
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.998
+     "conf": 0.999
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.996
+     "conf": 0.995
     },
     "falling_snow": {
      "value": "no",
@@ -884,13 +880,13 @@
    "lon": -106.0384,
    "tz": "America/Denver",
    "cam_page": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
-   "cams_used": 1,
+   "cams_used": 2,
    "cams_total": 4,
    "cams": [
     {
      "name": "Mountain ridge view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:14+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
@@ -902,8 +898,8 @@
     {
      "name": "Breckenridge lift top",
      "role": "summit",
-     "read_at": null,
-     "no_read": "fogged in"
+     "read_at": "2026-12-12T19:18:40+00:00",
+     "no_read": null
     },
     {
      "name": "Breck Snow Stake",
@@ -925,15 +921,15 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Breckenridge: not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snowmaking": {
      "value": "off",
-     "conf": 0.987
+     "conf": 0.988
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.852
+     "conf": 0.995
     }
    },
    "stake_inches": null,
@@ -952,25 +948,25 @@
    "lon": -111.508,
    "tz": "America/Denver",
    "cam_page": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
-   "cams_used": 5,
+   "cams_used": 4,
    "cams_total": 7,
    "cams": [
     {
      "name": "Park City ridge panorama",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
      "name": "Base area from deck",
      "role": "base",
-     "read_at": "2026-12-12T18:18:15+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     },
     {
      "name": "Lift tower and pond",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:23+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
@@ -982,25 +978,25 @@
     {
      "name": "Park City base plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:40+00:00",
      "no_read": null
     },
     {
      "name": "parkcitycrescentridge",
      "role": "trail",
      "read_at": null,
-     "no_read": "feed frozen"
+     "no_read": "fogged in"
     },
     {
      "name": "Base lift terminal plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 3.1,
-    "snow_next72_in": 5.2,
+    "snow_next24_in": 2.6,
+    "snow_next72_in": 4.8,
     "precip_chance_next24_pct": 81,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -1028,25 +1024,25 @@
     {
      "name": "Vail summit snowgun view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
      "name": "Vail summit ridge view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
      "name": "vaileaglesnest",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
      "name": "Vail high alpine ridge",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
@@ -1086,13 +1082,13 @@
     {
      "name": "Base plaza clock tower",
      "role": "base",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
      "name": "Lift top terminal",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:15+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
@@ -1104,18 +1100,18 @@
     {
      "name": "Daisy lift bottom",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:16+00:00",
+     "read_at": "2026-12-12T19:18:41+00:00",
      "no_read": null
     },
     {
      "name": "Stevens Pass upper slopes",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:16+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 8.9,
+    "snow_next24_in": 9.3,
     "snow_next72_in": 19.5,
     "precip_chance_next24_pct": 100,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -1191,8 +1187,8 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 4.0,
-    "snow_next72_in": 7.5,
+    "snow_next24_in": 3.4,
+    "snow_next72_in": 6.9,
     "precip_chance_next24_pct": 79,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -1203,7 +1199,7 @@
    "label": "No read",
    "verdict": "No read",
    "line": "Alta: no clear view right now (Alta base area visibility: fog, whiteout or blocked lens (edges far below clear-day reference)).",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {},
    "stake_inches": null,
    "stake_conf": null,
@@ -1227,7 +1223,7 @@
     {
      "name": "teewinot.jpg",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:16+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
@@ -1239,20 +1235,20 @@
     {
      "name": "Jackson Hole base lift",
      "role": "base",
-     "read_at": "2026-12-12T18:18:16+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
      "name": "Base village ice rink",
      "role": "base",
-     "read_at": "2026-12-12T17:18:25+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.4,
-    "snow_next72_in": 2.6,
-    "precip_chance_next24_pct": 24,
+    "snow_next72_in": 3.1,
+    "precip_chance_next24_pct": 28,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.5875&lon=-110.8279",
@@ -1273,20 +1269,20 @@
    "lon": -121.6886,
    "tz": "America/Los_Angeles",
    "cam_page": "https://www.mtbachelor.com/the-mountain/webcams/",
-   "cams_used": 2,
+   "cams_used": 0,
    "cams_total": 3,
    "cams": [
     {
      "name": "Top of Outback",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:16+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "view moved"
     },
     {
      "name": "Top of Cloudchaser",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:16+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "view moved"
     },
     {
      "name": "yt:ORlXPRywWd4",
@@ -1296,33 +1292,20 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.9,
+    "snow_next24_in": 1.5,
     "snow_next72_in": 7.9,
-    "precip_chance_next24_pct": 50,
+    "precip_chance_next24_pct": 86,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.9792&lon=-121.6886",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Mt Bachelor: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
-   "fields": {
-    "snow_cover": {
-     "value": "good",
-     "conf": 1.0
-    },
-    "snowmaking": {
-     "value": "off",
-     "conf": 0.995
-    },
-    "falling_snow": {
-     "value": "no",
-     "conf": 1.0
-    }
-   },
+   "status": "No read",
+   "label": "No read",
+   "verdict": "No read",
+   "line": "Mt Bachelor: no clear view right now (Top of Outback moved: view differs from reference (moved or different preset)).",
+   "read_at": "2026-12-12T19:22:52+00:00",
+   "fields": {},
    "stake_inches": null,
    "stake_conf": null,
    "check": {
@@ -1351,13 +1334,13 @@
     {
      "name": "Winter Park lower slopes",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:17+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
      "name": "Winter Park town view",
      "role": "base",
-     "read_at": "2026-12-12T18:18:17+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     }
    ],
@@ -1373,20 +1356,20 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Winter Park: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "line": "Winter Park: good cover, snowing now.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.989
+     "conf": 0.995
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.951
+     "conf": 0.978
     },
     "falling_snow": {
-     "value": "no",
-     "conf": 0.996
+     "value": "yes",
+     "conf": 0.998
     }
    },
    "stake_inches": null,
@@ -1405,7 +1388,7 @@
    "lon": -111.6556,
    "tz": "America/Denver",
    "cam_page": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
-   "cams_used": 1,
+   "cams_used": 0,
    "cams_total": 7,
    "cams": [
     {
@@ -1417,8 +1400,8 @@
     {
      "name": "Snowbird slope view",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:17+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     },
     {
      "name": "Snowbird lift top",
@@ -1452,33 +1435,20 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 4.2,
-    "snow_next72_in": 7.7,
+    "snow_next24_in": 3.6,
+    "snow_next72_in": 7.1,
     "precip_chance_next24_pct": 79,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.5830&lon=-111.6556",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Snowbird: good cover, snowing now.",
-   "read_at": "2026-12-12T18:21:30+00:00",
-   "fields": {
-    "snow_cover": {
-     "value": "good",
-     "conf": 0.999
-    },
-    "snowmaking": {
-     "value": "off",
-     "conf": 0.963
-    },
-    "falling_snow": {
-     "value": "yes",
-     "conf": 0.981
-    }
-   },
+   "status": "No read",
+   "label": "No read",
+   "verdict": "No read",
+   "line": "Snowbird: no clear view right now (1 cam clear but not read yet; reader is off).",
+   "read_at": "2026-12-12T19:22:52+00:00",
+   "fields": {},
    "stake_inches": null,
    "stake_conf": null,
    "check": {
@@ -1507,13 +1477,13 @@
     {
      "name": "Deer Valley summit sign",
      "role": "summit",
-     "read_at": "2026-12-12T16:18:27+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 3.2,
-    "snow_next72_in": 5.4,
+    "snow_next24_in": 2.7,
+    "snow_next72_in": 4.9,
     "precip_chance_next24_pct": 79,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -1535,50 +1505,50 @@
    "lon": -121.711,
    "tz": "America/Los_Angeles",
    "cam_page": "https://timberlinelodge.com/webcams/",
-   "cams_used": 4,
+   "cams_used": 6,
    "cams_total": 6,
    "cams": [
     {
      "name": "Timberline Lodge front",
      "role": "base",
-     "read_at": "2026-12-12T18:18:17+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
      "name": "Timberline Lodge base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:17+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
      "name": "Lift terminal and tower",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:17+00:00",
+     "read_at": "2026-12-12T19:18:42+00:00",
      "no_read": null
     },
     {
      "name": "Chairlift line, Timberline",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:26+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Timberline parking lot",
      "role": "base",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:43+00:00",
+     "no_read": null
     },
     {
      "name": "Lift line in fog",
      "role": "trail",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:43+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 4.7,
+    "snow_next24_in": 5.4,
     "snow_next72_in": 15.8,
-    "precip_chance_next24_pct": 97,
+    "precip_chance_next24_pct": 99,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=45.3311&lon=-121.7110",
@@ -1588,7 +1558,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Timberline Lodge: good cover.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -1596,7 +1566,7 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 0.997
     }
    },
    "stake_inches": null,
@@ -1621,25 +1591,25 @@
     {
      "name": "heavenlymidstation",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:28+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Heavenly lift top view",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:26+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Heavenly summit overlooking Lake Tahoe",
      "role": "summit",
-     "read_at": "2026-12-12T16:18:28+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Heavenly lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:18+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     }
    ],
@@ -1656,7 +1626,7 @@
    "label": "Busy",
    "verdict": "Busy",
    "line": "Heavenly: good cover, base busy.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -1664,7 +1634,7 @@
     },
     "base_busyness": {
      "value": "busy",
-     "conf": 0.961
+     "conf": 0.939
     }
    },
    "stake_inches": null,
@@ -1689,19 +1659,19 @@
     {
      "name": "Keystone summit ridge view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:18+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Keystone upper slope",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:18+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Keystone Lake village",
      "role": "base",
-     "read_at": "2026-12-12T18:18:18+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
@@ -1713,14 +1683,14 @@
     {
      "name": "Keystone bridge base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:18+00:00",
+     "read_at": "2026-12-12T19:18:43+00:00",
      "no_read": null
     },
     {
      "name": "Keystone Snow Stake",
      "role": "stake",
      "read_at": null,
-     "no_read": "feed frozen"
+     "no_read": "not read yet"
     }
    ],
    "forecast": {
@@ -1765,19 +1735,19 @@
     {
      "name": "Copper race hill finish",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Copper base lift area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Summit lift top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
@@ -1789,7 +1759,7 @@
    ],
    "forecast": {
     "snow_next24_in": 0.5,
-    "snow_next72_in": 1.5,
+    "snow_next72_in": 1.4,
     "precip_chance_next24_pct": 39,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -1800,19 +1770,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Copper Mountain: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.999
+     "conf": 0.998
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.995
+     "conf": 0.994
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.998
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -1843,20 +1813,20 @@
     {
      "name": "Bogus Basin Base Area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Summit lift top",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:27+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.2,
+    "snow_next24_in": 0.4,
     "snow_next72_in": 3.4,
-    "precip_chance_next24_pct": 32,
+    "precip_chance_next24_pct": 57,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.7640&lon=-116.1027",
@@ -1866,11 +1836,11 @@
    "label": "Busy",
    "verdict": "Busy",
    "line": "Bogus Basin: good cover, base busy.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.998
+     "conf": 1.0
     },
     "base_busyness": {
      "value": "busy",
@@ -1893,48 +1863,48 @@
    "lon": -116.6229,
    "tz": "America/Los_Angeles",
    "cam_page": "https://www.schweitzer.com/mountain-info/webcam",
-   "cams_used": 4,
+   "cams_used": 6,
    "cams_total": 6,
    "cams": [
     {
      "name": "yt:7INfYvwClC0",
      "role": "trail",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:44+00:00",
+     "no_read": null
     },
     {
      "name": "Creekside Express base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Schweitzer summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Schweitzer summit chairlift",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:27+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Chairlift on bare slope",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:29+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Schweitzer chairlift tower",
      "role": "trail",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:44+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 2.5,
+    "snow_next24_in": 2.6,
     "snow_next72_in": 6.5,
     "precip_chance_next24_pct": 98,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -1946,15 +1916,15 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Schweitzer: no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.989
+     "conf": 0.99
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.995
+     "conf": 0.997
     },
     "falling_snow": {
      "value": "no",
@@ -1989,7 +1959,7 @@
     {
      "name": "Kirkwood base lifts",
      "role": "base",
-     "read_at": "2026-12-12T17:18:27+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     }
    ],
@@ -2006,7 +1976,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Kirkwood: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -2014,7 +1984,7 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.979
+     "conf": 0.992
     },
     "falling_snow": {
      "value": "no",
@@ -2049,19 +2019,19 @@
     {
      "name": "northstarspluto",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:30+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "northstarmidmountain",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:30+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
      "name": "Northstar Village rink",
      "role": "base",
-     "read_at": "2026-12-12T18:18:19+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     }
    ],
@@ -2078,15 +2048,15 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Northstar: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.997
+     "conf": 0.992
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -2111,7 +2081,7 @@
     {
      "name": "Wolf Creek lift line",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:28+00:00",
+     "read_at": "2026-12-12T19:18:44+00:00",
      "no_read": null
     },
     {
@@ -2140,7 +2110,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Wolf Creek: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -2156,7 +2126,7 @@
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.977
+     "conf": 0.963
     }
    },
    "stake_inches": null,
@@ -2181,7 +2151,7 @@
     {
      "name": "Base lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
@@ -2210,7 +2180,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Crested Butte: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -2222,7 +2192,7 @@
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.877
+     "conf": 0.778
     },
     "falling_snow": {
      "value": "no",
@@ -2251,7 +2221,7 @@
     {
      "name": "Telluride base slope",
      "role": "base",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
@@ -2263,13 +2233,13 @@
     {
      "name": "Telluride peak view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Telluride high mountain view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     }
    ],
@@ -2286,19 +2256,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Telluride: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.996
+     "conf": 0.994
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.923
+     "conf": 0.994
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.959
+     "conf": 0.967
     },
     "snowmaking": {
      "value": "off",
@@ -2306,7 +2276,7 @@
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -2331,13 +2301,13 @@
     {
      "name": "Boyne Mountain base village",
      "role": "base",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Boyne Mountain base village",
      "role": "base",
-     "read_at": "2026-12-12T18:18:20+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
@@ -2361,13 +2331,13 @@
     {
      "name": "Boyne Mountain base slope",
      "role": "base",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Base plaza lift terminal",
      "role": "base",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     }
    ],
@@ -2384,7 +2354,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Boyne Mountain: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -2429,12 +2399,12 @@
     {
      "name": "Crystal Mountain summit panorama",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 4.5,
+    "snow_next24_in": 4.8,
     "snow_next72_in": 10.6,
     "precip_chance_next24_pct": 100,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -2446,15 +2416,15 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Crystal Mountain: good cover.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.993
+     "conf": 0.98
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.996
+     "conf": 0.998
     }
    },
    "stake_inches": null,
@@ -2484,9 +2454,9 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 3.6,
+    "snow_next24_in": 3.9,
     "snow_next72_in": 7.6,
-    "precip_chance_next24_pct": 95,
+    "precip_chance_next24_pct": 97,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=45.3311&lon=-121.6650",
@@ -2513,19 +2483,19 @@
     {
      "name": "Arapahoe Basin base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "summit",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.9,
-    "snow_next72_in": 2.0,
+    "snow_next24_in": 0.8,
+    "snow_next72_in": 1.9,
     "precip_chance_next24_pct": 46,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -2535,20 +2505,16 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Arapahoe Basin: no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "line": "Arapahoe Basin: not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
-    "fresh_snow": {
-     "value": "none",
-     "conf": 0.769
-    },
     "snowmaking": {
      "value": "off",
-     "conf": 0.993
+     "conf": 0.995
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.945
+     "conf": 0.984
     }
    },
    "stake_inches": null,
@@ -2574,11 +2540,11 @@
      "name": "roundshot:602",
      "role": "summit",
      "read_at": null,
-     "no_read": "feed frozen"
+     "no_read": "fogged in"
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.6,
+    "snow_next24_in": 0.7,
     "snow_next72_in": 2.4,
     "precip_chance_next24_pct": 96,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -2607,25 +2573,25 @@
     {
      "name": "Panoramic summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Summit panorama",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Valley panorama from ridge",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     },
     {
      "name": "Snowmass base panorama",
      "role": "base",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:45+00:00",
      "no_read": null
     }
    ],
@@ -2642,11 +2608,11 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Aspen Snowmass: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.979
+     "conf": 0.984
     },
     "snow_cover": {
      "value": "good",
@@ -2654,11 +2620,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.989
+     "conf": 0.992
     },
     "falling_snow": {
      "value": "no",
-     "conf": 1.0
+     "conf": 0.997
     }
    },
    "stake_inches": null,
@@ -2683,13 +2649,13 @@
     {
      "name": "Beaver Creek groomed run",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:46+00:00",
      "no_read": null
     },
     {
      "name": "Beaver Creek Village Plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:21+00:00",
+     "read_at": "2026-12-12T19:18:46+00:00",
      "no_read": null
     }
    ],
@@ -2705,24 +2671,20 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Beaver Creek: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "line": "Beaver Creek: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
-    "fresh_snow": {
-     "value": "none",
-     "conf": 0.857
-    },
     "snow_cover": {
      "value": "good",
-     "conf": 0.998
+     "conf": 0.999
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.99
+     "conf": 0.995
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.991
+     "conf": 0.982
     }
    },
    "stake_inches": null,
@@ -2747,14 +2709,14 @@
     {
      "name": "Cannon summit lift view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:22+00:00",
+     "read_at": "2026-12-12T19:18:46+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 29,
+    "precip_chance_next24_pct": 21,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.1563&lon=-71.6987",
@@ -2781,19 +2743,19 @@
     {
      "name": "Summit lift towers view",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:30+00:00",
+     "read_at": "2026-12-12T19:18:46+00:00",
      "no_read": null
     },
     {
      "name": "Sierra base plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:22+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     },
     {
      "name": "Sierra-at-Tahoe chairlift slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:30+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     },
     {
@@ -2816,23 +2778,23 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Sierra-at-Tahoe: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.982
+     "conf": 0.995
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.98
+     "conf": 0.993
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.98
+     "conf": 0.983
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.997
+     "conf": 0.998
     },
     "falling_snow": {
      "value": "no",
@@ -2861,7 +2823,7 @@
     {
      "name": "base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:22+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     },
     {
@@ -2873,7 +2835,7 @@
     {
      "name": "Highline Ridge Cat Walk",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:22+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     }
    ],
@@ -2890,23 +2852,23 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Taos Ski Valley: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 1.0
+     "conf": 0.995
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.997
+     "conf": 0.994
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.862
+     "conf": 0.909
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.988
+     "conf": 0.989
     }
    },
    "stake_inches": null,
@@ -2948,9 +2910,9 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.4,
-    "snow_next72_in": 6.9,
-    "precip_chance_next24_pct": 30,
+    "snow_next24_in": 0.5,
+    "snow_next72_in": 7.6,
+    "precip_chance_next24_pct": 41,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.7889&lon=-110.9578",
@@ -2960,7 +2922,7 @@
    "label": "No read",
    "verdict": "No read",
    "line": "Grand Targhee: no clear view right now (Dreamcatcher lift base stale: identical to previous 5 frames).",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {},
    "stake_inches": null,
    "stake_conf": null,
@@ -2990,24 +2952,24 @@
     {
      "name": "Base Lodge slope",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     },
     {
      "name": "Base lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     },
     {
      "name": "Whitefish summit panorama",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 2.6,
+    "snow_next24_in": 2.7,
     "snow_next72_in": 4.5,
     "precip_chance_next24_pct": 92,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -3019,15 +2981,15 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Whitefish Mountain: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.999
+     "conf": 1.0
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.806
+     "conf": 0.835
     },
     "falling_snow": {
      "value": "no",
@@ -3057,7 +3019,7 @@
      "name": "Snow stake",
      "role": "stake",
      "read_at": null,
-     "no_read": "not read yet"
+     "no_read": "feed frozen"
     },
     {
      "name": "Eldora chairlift slope",
@@ -3068,7 +3030,7 @@
     {
      "name": "Eldora lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:47+00:00",
      "no_read": null
     }
    ],
@@ -3084,8 +3046,8 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Eldora: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:30+00:00",
+   "line": "Eldora: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -3094,10 +3056,6 @@
     "snowmaking": {
      "value": "off",
      "conf": 0.997
-    },
-    "base_busyness": {
-     "value": "normal",
-     "conf": 0.873
     },
     "falling_snow": {
      "value": "no",
@@ -3120,31 +3078,44 @@
    "lon": -72.7901,
    "tz": "America/New_York",
    "cam_page": "https://www.smuggs.com/conditions-stats/web-cams/",
-   "cams_used": 0,
+   "cams_used": 1,
    "cams_total": 1,
    "cams": [
     {
      "name": "yt:kTgqKDE1Sx8",
      "role": "trail",
-     "read_at": null,
-     "no_read": "feed frozen"
+     "read_at": "2026-12-12T19:18:47+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 13,
+    "precip_chance_next24_pct": 10,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.5886&lon=-72.7901",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "No read",
-   "label": "No read",
-   "verdict": "No read",
-   "line": "Smugglers' Notch: no clear view right now (yt:kTgqKDE1Sx8 stale: identical to previous 2 frames).",
-   "read_at": "2026-12-12T18:21:31+00:00",
-   "fields": {},
+   "status": "Fair",
+   "label": "Fair",
+   "verdict": "OK",
+   "line": "Smugglers' Notch: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
+   "fields": {
+    "snow_cover": {
+     "value": "good",
+     "conf": 0.981
+    },
+    "snowmaking": {
+     "value": "off",
+     "conf": 0.988
+    },
+    "falling_snow": {
+     "value": "no",
+     "conf": 0.997
+    }
+   },
    "stake_inches": null,
    "stake_conf": null,
    "check": {
@@ -3161,7 +3132,7 @@
    "lon": -111.5919,
    "tz": "America/Denver",
    "cam_page": "https://www.solitudemountain.com/mountain-and-village/webcams",
-   "cams_used": 5,
+   "cams_used": 3,
    "cams_total": 9,
    "cams": [
     {
@@ -3173,8 +3144,8 @@
     {
      "name": "Lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     },
     {
      "name": "Solitude wooded trail",
@@ -3185,7 +3156,7 @@
     {
      "name": "yt:Yx3QmuKfwjY",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     },
     {
@@ -3203,8 +3174,8 @@
     {
      "name": "Solitude trail map junction",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:33+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     },
     {
      "name": "Solitude lift top",
@@ -3215,13 +3186,13 @@
     {
      "name": "Chairlift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 3.2,
-    "snow_next72_in": 6.3,
+    "snow_next24_in": 2.7,
+    "snow_next72_in": 5.9,
     "precip_chance_next24_pct": 81,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -3232,7 +3203,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Solitude: good cover, snowing now.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -3269,13 +3240,13 @@
     {
      "name": "Base area deck view",
      "role": "base",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     },
     {
      "name": "49DN Summit",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:23+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     }
    ],
@@ -3292,7 +3263,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "49 Degrees North: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -3300,11 +3271,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 0.997
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.959
+     "conf": 0.776
     },
     "falling_snow": {
      "value": "no",
@@ -3327,13 +3298,13 @@
    "lon": -92.79,
    "tz": "America/Chicago",
    "cam_page": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
-   "cams_used": 1,
+   "cams_used": 2,
    "cams_total": 3,
    "cams": [
     {
      "name": "Afton Alps lift base",
      "role": "base",
-     "read_at": "2026-12-12T16:18:34+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     },
     {
@@ -3345,44 +3316,44 @@
     {
      "name": "Afton Alps base slope",
      "role": "base",
-     "read_at": null,
-     "no_read": "feed frozen"
+     "read_at": "2026-12-12T19:18:48+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.6,
-    "snow_next72_in": 0.6,
+    "snow_next24_in": 0.5,
+    "snow_next72_in": 0.5,
     "precip_chance_next24_pct": 68,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.8570&lon=-92.7900",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Afton Alps: good cover, no new snow, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "status": "Thin cover",
+   "label": "Thin cover",
+   "verdict": "Thin cover",
+   "line": "Afton Alps: thin cover, no new snow, base quiet, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.988
+     "conf": 0.999
     },
     "snow_cover": {
-     "value": "good",
-     "conf": 0.938
+     "value": "thin",
+     "conf": 0.999
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.997
+     "conf": 0.998
     },
     "base_busyness": {
-     "value": "normal",
-     "conf": 0.925
+     "value": "quiet",
+     "conf": 0.999
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.933
+     "conf": 0.998
     }
    },
    "stake_inches": null,
@@ -3407,48 +3378,48 @@
     {
      "name": "Angel Fire lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:48+00:00",
      "no_read": null
     },
     {
      "name": "Lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "aflive1",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Angel Fire summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Angel Fire lower slope",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Angel Fire base lift",
      "role": "base",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Angel Fire lift line",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 1.9,
+    "snow_next24_in": 2.0,
     "snow_next72_in": 2.3,
     "precip_chance_next24_pct": 76,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -3456,27 +3427,27 @@
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=36.3900&lon=-105.2900",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Angel Fire: good cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "status": "Busy",
+   "label": "Busy",
+   "verdict": "Busy",
+   "line": "Angel Fire: good cover, no new snow, base busy, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.999
+     "conf": 0.996
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.995
+     "conf": 0.998
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.998
+     "conf": 0.999
     },
     "base_busyness": {
-     "value": "quiet",
-     "conf": 0.999
+     "value": "busy",
+     "conf": 0.837
     },
     "falling_snow": {
      "value": "no",
@@ -3505,13 +3476,13 @@
     {
      "name": "Attitash lift base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "attitash1",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:34+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
@@ -3530,27 +3501,27 @@
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.0800&lon=-71.2300",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Thin cover",
-   "label": "Thin cover",
-   "verdict": "Thin cover",
-   "line": "Attitash: thin cover, no new snow, base quiet.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "status": "Fair",
+   "label": "Fair",
+   "verdict": "OK",
+   "line": "Attitash: good cover, no new snow, base quiet.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.997
+     "conf": 0.999
     },
     "snow_cover": {
-     "value": "thin",
-     "conf": 0.997
+     "value": "good",
+     "conf": 0.933
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.989
+     "conf": 0.928
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.996
+     "conf": 0.992
     }
    },
    "stake_inches": null,
@@ -3575,13 +3546,13 @@
     {
      "name": "Bear Creek base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:24+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Bear Creek base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:25+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     }
    ],
@@ -3598,7 +3569,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Bear Creek: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -3637,14 +3608,14 @@
    "lon": -120.0,
    "tz": "America/Los_Angeles",
    "cam_page": "https://www.bearvalley.com/webcam",
-   "cams_used": 0,
+   "cams_used": 1,
    "cams_total": 2,
    "cams": [
     {
      "name": "Mokelumne Express base",
      "role": "base",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:49+00:00",
+     "no_read": null
     },
     {
      "name": "Groomed trail, Bear Valley",
@@ -3662,12 +3633,21 @@
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=38.4900&lon=-120.0000",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "No read",
-   "label": "No read",
-   "verdict": "No read",
-   "line": "Bear Valley: no clear view right now (Mokelumne Express base moved: view differs from reference (moved or different preset)).",
-   "read_at": "2026-12-12T18:21:31+00:00",
-   "fields": {},
+   "status": "Fair",
+   "label": "Fair",
+   "verdict": "OK",
+   "line": "Bear Valley: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
+   "fields": {
+    "snow_cover": {
+     "value": "good",
+     "conf": 0.992
+    },
+    "falling_snow": {
+     "value": "no",
+     "conf": 1.0
+    }
+   },
    "stake_inches": null,
    "stake_conf": null,
    "check": {
@@ -3690,7 +3670,7 @@
     {
      "name": "Beech Mountain fog view",
      "role": "summit",
-     "read_at": "2026-12-12T16:18:35+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     }
    ],
@@ -3724,7 +3704,7 @@
     {
      "name": "Boreal lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:25+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
@@ -3747,11 +3727,11 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Boreal: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.998
+     "conf": 0.999
     },
     "falling_snow": {
      "value": "no",
@@ -3780,19 +3760,19 @@
     {
      "name": "Bare slope lift line",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Chairlift slope line",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     },
     {
      "name": "Base slope and chairlift",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:49+00:00",
      "no_read": null
     }
    ],
@@ -3809,7 +3789,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Boston Mills Brandywine: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -3817,11 +3797,11 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 1.0
+     "conf": 0.999
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 1.0
     },
     "falling_snow": {
      "value": "no",
@@ -3890,8 +3870,8 @@
    ],
    "forecast": {
     "snow_next24_in": 1.0,
-    "snow_next72_in": 4.7,
-    "precip_chance_next24_pct": 53,
+    "snow_next72_in": 4.6,
+    "precip_chance_next24_pct": 64,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=45.8200&lon=-110.9000",
@@ -3918,7 +3898,7 @@
     {
      "name": "Bristol Mountain summit slope",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
@@ -3930,14 +3910,14 @@
     {
      "name": "Snowmaking trail and lift line",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 9,
+    "precip_chance_next24_pct": 10,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.7500&lon=-77.4000",
@@ -3947,15 +3927,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Bristol Mountain: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 1.0
+     "conf": 0.999
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.999
+     "conf": 0.998
     },
     "snowmaking": {
      "value": "off",
@@ -3982,20 +3962,20 @@
    "lon": -72.94,
    "tz": "America/New_York",
    "cam_page": "https://bromley.com/webcams",
-   "cams_used": 2,
+   "cams_used": 1,
    "cams_total": 2,
    "cams": [
     {
      "name": "Bromley lower slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:33+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
      "name": "e3816f26",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:26+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "fogged in"
     }
    ],
    "forecast": {
@@ -4007,22 +3987,30 @@
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.2100&lon=-72.9400",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Bromley: good cover.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "status": "Thin cover",
+   "label": "Thin cover",
+   "verdict": "Thin cover",
+   "line": "Bromley: thin cover, no new snow.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
+    "fresh_snow": {
+     "value": "none",
+     "conf": 0.999
+    },
     "snow_cover": {
-     "value": "good",
-     "conf": 0.994
+     "value": "thin",
+     "conf": 0.993
+    },
+    "snowmaking": {
+     "value": "off",
+     "conf": 0.989
     }
    },
    "stake_inches": null,
    "stake_conf": null,
    "check": {
     "reads": 49,
-    "agreement": 1.0,
+    "agreement": 0.987,
     "at": "2026-11-29T14:19:40+00:00"
    }
   },
@@ -4045,8 +4033,8 @@
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.9,
-    "snow_next72_in": 0.9,
+    "snow_next24_in": 0.8,
+    "snow_next72_in": 0.8,
     "precip_chance_next24_pct": 69,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -4057,7 +4045,7 @@
    "label": "No read",
    "verdict": "No read",
    "line": "Buck Hill: no clear view right now (Buck Hill Clock Tower stale: identical to previous 5 frames).",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {},
    "stake_inches": null,
    "stake_conf": null,
@@ -4081,7 +4069,7 @@
     {
      "name": "Chairlift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
@@ -4104,7 +4092,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Caberfae Peaks: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -4112,7 +4100,7 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.994
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
@@ -4120,7 +4108,7 @@
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 1.0
+     "conf": 0.997
     },
     "falling_snow": {
      "value": "no",
@@ -4149,19 +4137,19 @@
     {
      "name": "Canaan base lift area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
      "name": "689fab99423ec",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
      "name": "67588ef2adde5",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4178,23 +4166,23 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Canaan Valley: good cover, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.99
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.997
+     "conf": 0.956
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.989
+     "conf": 0.991
     },
     "falling_snow": {
      "value": "no",
-     "conf": 1.0
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -4219,13 +4207,13 @@
     {
      "name": "Crotched chairlift trail",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
      "name": "Summit trail junction",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4242,11 +4230,11 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Crotched Mountain: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.994
+     "conf": 0.997
     },
     "snow_cover": {
      "value": "thin",
@@ -4258,7 +4246,7 @@
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -4283,13 +4271,13 @@
     {
      "name": "Lodge deck picnic tables",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     },
     {
      "name": "Base lodge deck, chairlift",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4305,16 +4293,12 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Diamond Peak: good cover, base quiet.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "line": "Diamond Peak: good cover.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.97
-    },
-    "base_busyness": {
-     "value": "quiet",
-     "conf": 0.779
+     "conf": 0.988
     }
    },
    "stake_inches": null,
@@ -4339,7 +4323,7 @@
     {
      "name": "yt:RjXOWYVMqA0",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:36+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4356,23 +4340,23 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Dodge Ridge: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.978
+     "conf": 0.996
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.992
+     "conf": 0.966
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.998
+     "conf": 0.997
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -4397,7 +4381,7 @@
     {
      "name": "Donner Ranch base lift",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4431,7 +4415,7 @@
     {
      "name": "Granby Ranch base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:50+00:00",
      "no_read": null
     }
    ],
@@ -4447,28 +4431,24 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Granby Ranch: good cover, no new snow, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "line": "Granby Ranch: good cover, no new snow, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.829
+     "conf": 0.972
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.998
+     "conf": 0.999
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.991
-    },
-    "base_busyness": {
-     "value": "normal",
-     "conf": 0.916
+     "conf": 0.983
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.967
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -4487,20 +4467,20 @@
    "lon": -112.31,
    "tz": "America/Denver",
    "cam_page": "https://www.skigd.com/webcam",
-   "cams_used": 0,
+   "cams_used": 1,
    "cams_total": 1,
    "cams": [
     {
      "name": "Great Divide upper slope",
      "role": "summit",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:51+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.0,
-    "snow_next72_in": 0.6,
-    "precip_chance_next24_pct": 10,
+    "snow_next24_in": 0.1,
+    "snow_next72_in": 0.7,
+    "precip_chance_next24_pct": 24,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=46.7500&lon=-112.3100",
@@ -4534,7 +4514,7 @@
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 3,
+    "precip_chance_next24_pct": 5,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.5000&lon=-76.1500",
@@ -4561,32 +4541,36 @@
     {
      "name": "Hidden Valley base lift",
      "role": "base",
-     "read_at": "2026-12-12T18:18:26+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 20,
+    "precip_chance_next24_pct": 22,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.0500&lon=-79.2500",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "Fair",
-   "label": "Fair",
-   "verdict": "OK",
-   "line": "Hidden Valley PA: base quiet.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "status": "Thin cover",
+   "label": "Thin cover",
+   "verdict": "Thin cover",
+   "line": "Hidden Valley PA: thin cover, base quiet.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
+    "snow_cover": {
+     "value": "thin",
+     "conf": 0.953
+    },
     "snowmaking": {
      "value": "off",
-     "conf": 0.924
+     "conf": 0.926
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.998
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -4611,19 +4595,19 @@
     {
      "name": "Lower trail and lift",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Chairlift trail view",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Discovery Learning Area",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     }
    ],
@@ -4640,7 +4624,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Jack Frost Big Boulder: thin cover, no new snow.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -4677,31 +4661,31 @@
     {
      "name": "Liberty base lift area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:27+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Lift line snowmaking slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Base village plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:27+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Summit lift top",
      "role": "summit",
-     "read_at": "2026-12-12T17:18:34+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "libertybackside",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:37+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     }
    ],
@@ -4718,7 +4702,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Liberty: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -4734,7 +4718,7 @@
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.997
+     "conf": 0.996
     },
     "falling_snow": {
      "value": "no",
@@ -4763,24 +4747,24 @@
     {
      "name": "Summit lift top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:27+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Chair 1 base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:27+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Chair 4 base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:27+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 3.0,
+    "snow_next24_in": 3.4,
     "snow_next72_in": 9.5,
     "precip_chance_next24_pct": 100,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -4792,19 +4776,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Lookout Pass: good cover, base normal.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 1.0
+     "conf": 0.998
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.994
+     "conf": 0.993
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.805
+     "conf": 0.75
     }
    },
    "stake_inches": null,
@@ -4857,14 +4841,14 @@
    "lon": -72.92,
    "tz": "America/New_York",
    "cam_page": "https://www.madriverglen.com/live-web-cam/",
-   "cams_used": 0,
+   "cams_used": 2,
    "cams_total": 3,
    "cams": [
     {
      "name": "Mad River Glen base lift",
      "role": "base",
-     "read_at": null,
-     "no_read": "view moved"
+     "read_at": "2026-12-12T19:18:51+00:00",
+     "no_read": null
     },
     {
      "name": "Single Chair lift line",
@@ -4875,8 +4859,8 @@
     {
      "name": "yt:JViQ_cai7aQ",
      "role": "trail",
-     "read_at": null,
-     "no_read": "not read yet"
+     "read_at": "2026-12-12T19:18:51+00:00",
+     "no_read": null
     }
    ],
    "forecast": {
@@ -4888,12 +4872,21 @@
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.2000&lon=-72.9200",
     "basis": "forecast for the resort's map point; snow at the base and summit can differ"
    },
-   "status": "No read",
-   "label": "No read",
-   "verdict": "No read",
-   "line": "Mad River Glen: no clear view right now (1 cam clear but not read yet; reader is off).",
-   "read_at": "2026-12-12T18:21:31+00:00",
-   "fields": {},
+   "status": "Fair",
+   "label": "Fair",
+   "verdict": "OK",
+   "line": "Mad River Glen: good cover, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
+   "fields": {
+    "snow_cover": {
+     "value": "good",
+     "conf": 0.984
+    },
+    "falling_snow": {
+     "value": "no",
+     "conf": 0.994
+    }
+   },
    "stake_inches": null,
    "stake_conf": null,
    "check": {
@@ -4916,13 +4909,13 @@
     {
      "name": "4 Star Express Lift",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:35+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     },
     {
      "name": "Mad River base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:28+00:00",
+     "read_at": "2026-12-12T19:18:51+00:00",
      "no_read": null
     }
    ],
@@ -4939,11 +4932,11 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Mad River Mountain: thin cover, no new snow, base quiet.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.997
+     "conf": 0.998
     },
     "snow_cover": {
      "value": "thin",
@@ -4951,7 +4944,7 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.986
+     "conf": 0.973
     },
     "base_busyness": {
      "value": "quiet",
@@ -4986,19 +4979,19 @@
     {
      "name": "Monarch snowy ridge trails",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:28+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     },
     {
      "name": "Base area from deck",
      "role": "base",
-     "read_at": "2026-12-12T18:18:28+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     },
     {
      "name": "Monarch lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:28+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     },
     {
@@ -5021,11 +5014,11 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Monarch: good cover, no new snow, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.997
+     "conf": 0.995
     },
     "snow_cover": {
      "value": "good",
@@ -5033,11 +5026,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.989
+     "conf": 0.991
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.818
+     "conf": 0.833
     },
     "falling_snow": {
      "value": "no",
@@ -5060,13 +5053,13 @@
    "lon": -72.08,
    "tz": "America/New_York",
    "cam_page": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
-   "cams_used": 3,
+   "cams_used": 2,
    "cams_total": 3,
    "cams": [
     {
      "name": "Base lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:28+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     },
     {
@@ -5078,14 +5071,14 @@
     {
      "name": "Mount Sunapee lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:29+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "feed frozen"
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 11,
+    "precip_chance_next24_pct": 8,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=43.3300&lon=-72.0800",
@@ -5095,7 +5088,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Mount Sunapee: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -5103,11 +5096,11 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.998
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.989
+     "conf": 0.994
     },
     "base_busyness": {
      "value": "quiet",
@@ -5115,7 +5108,7 @@
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 0.993
     }
    },
    "stake_inches": null,
@@ -5140,7 +5133,7 @@
     {
      "name": "mtashlandlodge",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:38+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     },
     {
@@ -5180,7 +5173,7 @@
     {
      "name": "Mt Brighton base slope",
      "role": "base",
-     "read_at": "2026-12-12T17:18:35+00:00",
+     "read_at": "2026-12-12T19:18:52+00:00",
      "no_read": null
     }
    ],
@@ -5197,7 +5190,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Mt Brighton: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -5209,11 +5202,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.993
+     "conf": 0.986
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.993
+     "conf": 0.989
     },
     "falling_snow": {
      "value": "no",
@@ -5270,7 +5263,7 @@
    "lon": -111.78,
    "tz": "America/Denver",
    "cam_page": "https://powdermountain.com/conditions#webcams",
-   "cams_used": 1,
+   "cams_used": 3,
    "cams_total": 4,
    "cams": [
     {
@@ -5282,24 +5275,24 @@
     {
      "name": "prism109 Lightning Ridge",
      "role": "trail",
-     "read_at": null,
-     "no_read": "feed frozen"
+     "read_at": "2026-12-12T19:18:53+00:00",
+     "no_read": null
     },
     {
      "name": "prism112 Paradise",
      "role": "trail",
-     "read_at": null,
-     "no_read": "feed frozen"
+     "read_at": "2026-12-12T19:18:53+00:00",
+     "no_read": null
     },
     {
      "name": "prism113 Timberline",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:29+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.4,
+    "snow_next24_in": 0.3,
     "snow_next72_in": 3.2,
     "precip_chance_next24_pct": 41,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -5328,13 +5321,13 @@
     {
      "name": "Flat Top Fever base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:29+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Powderhorn chairlift line",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:29+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
@@ -5356,20 +5349,16 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Powderhorn: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "line": "Powderhorn: no new snow, not snowing.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.934
-    },
-    "snow_cover": {
-     "value": "good",
-     "conf": 0.993
+     "conf": 0.908
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.974
+     "conf": 0.996
     },
     "falling_snow": {
      "value": "no",
@@ -5398,18 +5387,18 @@
     {
      "name": "Sipapu lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:29+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Sipapu base cabin",
      "role": "base",
-     "read_at": "2026-12-12T18:18:29+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 2.3,
+    "snow_next24_in": 2.4,
     "snow_next72_in": 2.7,
     "precip_chance_next24_pct": 71,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -5421,19 +5410,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Sipapu: good cover, base normal, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
-     "conf": 0.992
+     "conf": 0.996
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.989
+     "conf": 0.988
     },
     "base_busyness": {
      "value": "normal",
-     "conf": 0.854
+     "conf": 0.957
     },
     "falling_snow": {
      "value": "no",
@@ -5462,18 +5451,18 @@
     {
      "name": "Chairlift and trail",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:30+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Santa Fe Express base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:30+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 2.4,
+    "snow_next24_in": 2.5,
     "snow_next72_in": 2.7,
     "precip_chance_next24_pct": 65,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -5485,27 +5474,27 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Ski Santa Fe: good cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.977
+     "conf": 0.965
     },
     "snow_cover": {
      "value": "good",
-     "conf": 0.986
+     "conf": 0.997
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.978
+     "conf": 0.948
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 0.996
     },
     "falling_snow": {
      "value": "no",
-     "conf": 1.0
+     "conf": 0.999
     }
    },
    "stake_inches": null,
@@ -5530,38 +5519,38 @@
     {
      "name": "Snow Trails slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:36+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Snow Trails slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:36+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "stbeginners",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:40+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Snow Trails slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:36+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     },
     {
      "name": "Snow Trails lift slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:36+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 88,
+    "precip_chance_next24_pct": 90,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.6600&lon=-82.4800",
@@ -5571,15 +5560,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Snow Trails: thin cover, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "thin",
-     "conf": 1.0
+     "conf": 0.999
     },
     "visibility": {
      "value": "clear",
-     "conf": 0.999
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
@@ -5612,13 +5601,13 @@
     {
      "name": "Base lodge plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:53+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.8,
-    "snow_next72_in": 2.8,
+    "snow_next24_in": 0.7,
+    "snow_next72_in": 2.7,
     "precip_chance_next24_pct": 45,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -5646,18 +5635,18 @@
     {
      "name": "Summit chairlift in fog",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
      "name": "Base village plaza",
      "role": "base",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 6.9,
+    "snow_next24_in": 7.1,
     "snow_next72_in": 11.7,
     "precip_chance_next24_pct": 100,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -5669,11 +5658,11 @@
    "label": "Looks good",
    "verdict": "Go",
    "line": "Summit at Snoqualmie: good cover, fresh snow, base quiet.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "light",
-     "conf": 0.958
+     "conf": 0.946
     },
     "snow_cover": {
      "value": "good",
@@ -5681,11 +5670,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.955
+     "conf": 0.958
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.802
+     "conf": 0.949
     }
    },
    "stake_inches": null,
@@ -5711,12 +5700,12 @@
      "name": "Storm snow board",
      "role": "stake",
      "read_at": null,
-     "no_read": "not read yet"
+     "no_read": "feed frozen"
     },
     {
      "name": "Summit lift top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
@@ -5756,13 +5745,13 @@
     {
      "name": "Tamarack summit ridge",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
      "name": "Summit Express top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
@@ -5774,14 +5763,14 @@
     {
      "name": "Mountain Base weather view",
      "role": "base",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.6,
+    "snow_next24_in": 0.8,
     "snow_next72_in": 3.8,
-    "precip_chance_next24_pct": 72,
+    "precip_chance_next24_pct": 90,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.6700&lon=-116.1200",
@@ -5791,7 +5780,7 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Tamarack: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -5864,24 +5853,24 @@
     {
      "name": "White Pass base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
      "name": "White Pass summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     },
     {
      "name": "Yurt area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:31+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 8.0,
+    "snow_next24_in": 8.5,
     "snow_next72_in": 15.4,
     "precip_chance_next24_pct": 100,
     "fetched_at": "2026-12-12T18:19:05+00:00",
@@ -5910,7 +5899,7 @@
     {
      "name": "Experts Choice Quad base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:54+00:00",
      "no_read": null
     }
    ],
@@ -5927,7 +5916,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Whitetail: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -5939,7 +5928,7 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.995
+     "conf": 0.972
     },
     "base_busyness": {
      "value": "quiet",
@@ -5984,14 +5973,14 @@
     {
      "name": "Wildcat base area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 27,
+    "precip_chance_next24_pct": 20,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=44.2600&lon=-71.2400",
@@ -6001,19 +5990,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Wildcat: no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.993
+     "conf": 0.996
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.964
+     "conf": 0.966
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.768
+     "conf": 0.932
     },
     "falling_snow": {
      "value": "no",
@@ -6048,7 +6037,7 @@
     {
      "name": "Wilmot main slope",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:41+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     }
    ],
@@ -6065,7 +6054,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Wilmot: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -6073,7 +6062,7 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.992
+     "conf": 0.998
     },
     "visibility": {
      "value": "clear",
@@ -6110,19 +6099,19 @@
     {
      "name": "4b9fdbff",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:38+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     },
     {
      "name": "Wintergreen lift loading area",
      "role": "base",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     },
     {
      "name": "Wintergreen base lodge",
      "role": "base",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     }
    ],
@@ -6139,27 +6128,31 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Wintergreen: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.99
+     "conf": 0.993
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.994
+     "conf": 0.997
+    },
+    "visibility": {
+     "value": "clear",
+     "conf": 0.995
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.99
+     "conf": 0.999
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.981
+     "conf": 0.999
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -6184,7 +6177,7 @@
     {
      "name": "Lift 5 base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:55+00:00",
      "no_read": null
     },
     {
@@ -6207,7 +6200,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Winterplace: thin cover, no new snow, base quiet, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -6215,15 +6208,15 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.791
+     "conf": 0.797
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.974
+     "conf": 0.947
     },
     "base_busyness": {
      "value": "quiet",
-     "conf": 0.997
+     "conf": 0.995
     },
     "falling_snow": {
      "value": "no",
@@ -6252,13 +6245,13 @@
     {
      "name": "Wisp lift line trail",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:32+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     },
     {
      "name": "4bbef078",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:33+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     }
    ],
@@ -6275,15 +6268,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Wisp: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.999
+     "conf": 0.998
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.988
+     "conf": 0.983
     },
     "falling_snow": {
      "value": "no",
@@ -6312,13 +6305,13 @@
     {
      "name": "Appalachian slope looking down",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:38+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     },
     {
      "name": "App Ski Mtn lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:33+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     }
    ],
@@ -6335,19 +6328,19 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Appalachian Ski Mtn: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.998
+     "conf": 0.999
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.992
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.999
+     "conf": 0.997
     },
     "falling_snow": {
      "value": "no",
@@ -6376,13 +6369,13 @@
     {
      "name": "massresort1",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:41+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     },
     {
      "name": "Massanutten snowmaking trail",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:38+00:00",
+     "read_at": "2026-12-12T19:18:56+00:00",
      "no_read": null
     },
     {
@@ -6405,7 +6398,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Massanutten: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -6446,7 +6439,7 @@
     {
      "name": "RidgeCam snowy clearing",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:33+00:00",
+     "read_at": "2026-12-12T19:18:57+00:00",
      "no_read": null
     },
     {
@@ -6458,7 +6451,7 @@
     {
      "name": "PHQ Cam summit view",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:33+00:00",
+     "read_at": "2026-12-12T19:18:58+00:00",
      "no_read": null
     }
    ],
@@ -6474,8 +6467,8 @@
    "status": "Fair",
    "label": "Fair",
    "verdict": "OK",
-   "line": "Ski Cooper: good cover, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "line": "Ski Cooper: good cover, snowing now.",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "snow_cover": {
      "value": "good",
@@ -6483,11 +6476,11 @@
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.995
+     "conf": 0.999
     },
     "falling_snow": {
-     "value": "no",
-     "conf": 0.978
+     "value": "yes",
+     "conf": 0.905
     }
    },
    "stake_inches": null,
@@ -6512,13 +6505,13 @@
     {
      "name": "Spirit Mountain lift top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:34+00:00",
+     "read_at": "2026-12-12T19:18:59+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 0.8,
-    "snow_next72_in": 0.8,
+    "snow_next24_in": 0.7,
+    "snow_next72_in": 0.7,
     "precip_chance_next24_pct": 94,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -6529,15 +6522,15 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Spirit Mountain: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.999
+     "conf": 0.996
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.99
+     "conf": 0.907
     },
     "snowmaking": {
      "value": "off",
@@ -6545,7 +6538,7 @@
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 0.998
     }
    },
    "stake_inches": null,
@@ -6570,7 +6563,7 @@
     {
      "name": "Bryce chairlift slope",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:41+00:00",
+     "read_at": "2026-12-12T19:18:59+00:00",
      "no_read": null
     }
    ],
@@ -6587,7 +6580,7 @@
    "label": "Thin cover",
    "verdict": "Thin cover",
    "line": "Bryce Resort: thin cover, no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
@@ -6595,15 +6588,15 @@
     },
     "snow_cover": {
      "value": "thin",
-     "conf": 0.994
+     "conf": 0.998
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.979
+     "conf": 0.993
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.999
+     "conf": 1.0
     }
    },
    "stake_inches": null,
@@ -6628,14 +6621,14 @@
     {
      "name": "Cataloochee base slope",
      "role": "base",
-     "read_at": "2026-12-12T18:18:35+00:00",
+     "read_at": "2026-12-12T19:19:00+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 4,
+    "precip_chance_next24_pct": 18,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=35.5600&lon=-83.0900",
@@ -6645,19 +6638,19 @@
    "label": "Fair",
    "verdict": "OK",
    "line": "Cataloochee: no new snow, not snowing.",
-   "read_at": "2026-12-12T18:21:31+00:00",
+   "read_at": "2026-12-12T19:22:52+00:00",
    "fields": {
     "fresh_snow": {
      "value": "none",
-     "conf": 0.998
+     "conf": 0.997
     },
     "snowmaking": {
      "value": "off",
-     "conf": 0.994
+     "conf": 0.997
     },
     "falling_snow": {
      "value": "no",
-     "conf": 0.998
+     "conf": 0.99
     }
    },
    "stake_inches": null,
@@ -6682,13 +6675,13 @@
     {
      "name": "Ballhooter lift base",
      "role": "base",
-     "read_at": "2026-12-12T18:18:36+00:00",
+     "read_at": "2026-12-12T19:19:01+00:00",
      "no_read": null
     },
     {
      "name": "Snowshoe lift top",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:37+00:00",
+     "read_at": "2026-12-12T19:19:02+00:00",
      "no_read": null
     }
    ],
@@ -6722,14 +6715,14 @@
     {
      "name": "yt:1TLQieIVRfU",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:37+00:00",
+     "read_at": "2026-12-12T19:19:03+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 39,
+    "precip_chance_next24_pct": 54,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=42.2800&lon=-78.6900",
@@ -6756,7 +6749,7 @@
     {
      "name": "mtpeter1",
      "role": "base",
-     "read_at": "2026-12-12T18:18:38+00:00",
+     "read_at": "2026-12-12T19:19:04+00:00",
      "no_read": null
     },
     {
@@ -6796,19 +6789,19 @@
     {
      "name": "roundtop1",
      "role": "base",
-     "read_at": "2026-12-12T18:18:38+00:00",
+     "read_at": "2026-12-12T19:19:04+00:00",
      "no_read": null
     },
     {
      "name": "roundtopdisco",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:47+00:00",
+     "read_at": "2026-12-12T19:19:04+00:00",
      "no_read": null
     },
     {
      "name": "roundtopjbar",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:48+00:00",
+     "read_at": "2026-12-12T19:19:04+00:00",
      "no_read": null
     }
    ],
@@ -6842,14 +6835,14 @@
     {
      "name": "laurelmainlodge",
      "role": "trail",
-     "read_at": "2026-12-12T16:18:48+00:00",
+     "read_at": "2026-12-12T19:19:04+00:00",
      "no_read": null
     }
    ],
    "forecast": {
     "snow_next24_in": 0.0,
     "snow_next72_in": 0.0,
-    "precip_chance_next24_pct": 17,
+    "precip_chance_next24_pct": 19,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
     "source_url": "https://forecast.weather.gov/MapClick.php?lat=40.1600&lon=-79.1700",
@@ -6876,13 +6869,13 @@
     {
      "name": "ipcam:olycam",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:39+00:00",
+     "read_at": "2026-12-12T19:19:05+00:00",
      "no_read": null
     }
    ],
    "forecast": {
-    "snow_next24_in": 1.5,
-    "snow_next72_in": 3.0,
+    "snow_next24_in": 1.6,
+    "snow_next72_in": 3.1,
     "precip_chance_next24_pct": 87,
     "fetched_at": "2026-12-12T18:19:05+00:00",
     "source": "US National Weather Service forecast",
@@ -6904,20 +6897,20 @@
    "lon": -106.41,
    "tz": "America/Denver",
    "cam_page": "https://sandiapeak.com/weather-conditions#webcam-container",
-   "cams_used": 2,
+   "cams_used": 1,
    "cams_total": 2,
    "cams": [
     {
      "name": "ski-cam",
      "role": "trail",
-     "read_at": "2026-12-12T17:18:48+00:00",
+     "read_at": "2026-12-12T19:19:05+00:00",
      "no_read": null
     },
     {
      "name": "tram-cam",
      "role": "summit",
-     "read_at": "2026-12-12T18:18:39+00:00",
-     "no_read": null
+     "read_at": null,
+     "no_read": "view moved"
     }
    ],
    "forecast": {
@@ -6950,7 +6943,7 @@
     {
      "name": "pajarito1",
      "role": "trail",
-     "read_at": "2026-12-12T18:18:40+00:00",
+     "read_at": "2026-12-12T19:19:05+00:00",
      "no_read": null
     }
    ],
